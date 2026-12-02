@@ -1,12 +1,12 @@
 :root {
-    --cor-fundo: #ff0095;
+    --cor-fundo: #ffffff;
     --cor-texto: #222222;
-    --cor-principal: #a3038e;
-    --cor-secundaria: #9b4d83;
+    --cor-principal: #bb04a3;
+    --cor-secundaria: #e983ca;
     --cor-hover: #c77dff;
-    --cor-superficie: #9b0361;
+    --cor-superficie: #e70791;
     --cor-card: #f3d9fa;
-    --cor-legenda: #555555;
+    --cor-legenda: #000000;
     --cor-clara: #ffffff;
     --cor-rodape: #222222;
 }
